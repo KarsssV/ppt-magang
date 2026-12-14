@@ -8,7 +8,7 @@
 #let anggota = (
   karla: (nama: "Karla Vania Widjanarko", panggilan: "Karla", nrp: "5025231123", warna: teal.darken(10%)),
   jasmine: (nama: "Jasmine Firdhousy Muslich", panggilan: "Jasmine", nrp: "5025231051", warna: blue),
-  alexis: (nama: "Imelda Alexis Jovita", panggilan: "Alexis", nrp: none, warna: rgb("#7C3AED")), // isi nrp: "..."
+  alexis: (nama: "Imelda Alexis Jovita", panggilan: "Alexis", nrp: "5025231032", warna: rgb("#7C3AED")), // isi nrp: "..."
 )
 
 // Siapa mengerjakan modul apa. Satu modul boleh lebih dari satu orang,
