@@ -27,7 +27,7 @@
       column-gutter: 8pt,
       tcard([Diperiksa server], accent: navy, height: 2.6cm)[Setiap perubahan status dicek lewat _policy_ sebelum disimpan.],
       tcard([Disiarkan ulang], accent: blue, height: 2.6cm)[Perubahan dikirim ke perangkat lain dan kotak masuk ikut diperbarui.],
-      tcard([Tombol sesuai hak], accent: teal, height: 2.6cm)[Hanya muncul saat kode aktif dan pengguna diizinkan.],
+      tcard([Tombol sesuai hak], accent: teal, height: 2.6cm)[Tiap perangkat menanyakan izinnya ke `/code-red/{id}/permissions`.],
     )
   ],
   shot-or(shot, [Tombol tangani / batalkan], "status-kode.png", width: 3.4cm, height: 6.9cm, caption: [Status kode]),

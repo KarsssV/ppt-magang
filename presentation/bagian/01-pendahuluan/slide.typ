@@ -7,7 +7,7 @@
 
 == Latar Belakang
 
-#block(below: 11pt)[Rumah sakit sudah memakai *SIMRS Khanza* sehari-hari, tetapi aksesnya terbatas pada komputer yang terpasang aplikasi _desktop_-nya.]
+#block(below: 11pt)[Rumah sakit sudah memakai *SIMRS Khanza* sehari-hari, tetapi aksesnya terbatas pada komputer yang terpasang aplikasi _desktop_-nya. Rumah sakit juga menyiapkan *akreditasi (20 Oktober 2026)*.]
 
 #let row-lb(a, b, c) = (
   card(inset: (x: 7pt, y: 5pt), side: red.lighten(25%), height: 0.98cm, align(horizon, text(size: 8pt, a))),

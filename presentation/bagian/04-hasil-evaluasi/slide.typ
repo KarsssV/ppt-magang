@@ -23,7 +23,7 @@
   tcard([Sudah diuji], accent: blue, height: 6.4cm, inset: 10pt)[
     #points(
       [_Black-box testing_ per komponen],
-      [*63 skenario* pada 11 komponen],
+      [*63 skenario* (11 komponen) dan *49 skenario* (6 fitur, laporan Alexis)],
       [Android, Flutter Web, peramban, dan Windows],
       [Akun dokter, perawat, petugas, admin],
       [_Endpoint_ diperiksa dengan Bruno, data dengan HeidiSQL/DBeaver],
@@ -37,6 +37,7 @@
       [Diuji di lingkungan pengembangan],
       [Belum ada _audit log_ dan autentikasi dua faktor],
       [Waktu tanggap kode darurat belum dicatat],
+      [Status darurat belum pasti sampai ke perangkat _offline_],
       [Hasil laboratorium dan radiologi belum ditampilkan],
       color: amber,
       size: 8.3pt,
@@ -44,7 +45,7 @@
   ],
 )
 
-== Hasil Pengujian
+== Hasil Pengujian (1/2)
 
 #grid(
   columns: (5.2cm, 1fr),
@@ -81,7 +82,38 @@
       ..bar([Desktop Emergency Code], 6),
     )
     #v(5pt)
-    #cap[Kajian medis, resep obat, dan penanganan status kode darurat tidak termasuk dalam 63 skenario ini.]
+    #cap[Sumber: buku magang Karla dan Jasmine. Kajian medis, resep, dan status kode darurat ada di slide berikutnya.]
+  ],
+)
+
+== Hasil Pengujian (2/2)
+
+#grid(
+  columns: (5.2cm, 1fr),
+  column-gutter: 14pt,
+  [
+    #card(fill: navy, inset: 12pt, height: 4.3cm, align(center + horizon, {
+      set par(spacing: 6pt)
+      block(text(size: 40pt, weight: 700, fill: white)[49#text(size: 20pt, fill: teal)[\/49]])
+      block(text(size: 9pt, fill: rgb("#C7D7EE"))[skenario _black-box_ \ berstatus berhasil])
+    }))
+    #card(inset: 7pt, text(size: 7.8pt)[Sebagian fitur juga diuji pada 63 skenario sebelumnya, sehingga kedua angka tidak dijumlahkan.])
+  ],
+  [
+    #clean-table(
+      columns: (4.3cm, 1fr, 1.7cm),
+      header: ([Fitur], [Yang diperiksa], [Hasil]),
+      size: 8.1pt,
+      inset: (x: 7pt, y: 5.5pt),
+      [Kode darurat], [Kirim kode, ubah status, penolakan `403`, rekaman suara], [*8 / 8*],
+      [Kajian medis IGD], [Simpan, ubah, hapus, duplikat `409`, hak tulis dokter], [*10 / 10*],
+      [Request & bug report], [Kirim, validasi, hapus, filter status], [*6 / 6*],
+      [Tindakan rawat inap], [Daftar, simpan, ubah, hak akses, data master], [*11 / 11*],
+      [Resep obat], [Simpan, validasi, riwayat, cakupan dokter], [*7 / 7*],
+      [Pasien IGD], [Daftar, pencarian, detail, navigasi formulir], [*7 / 7*],
+    )
+    #v(4pt)
+    #cap[Sumber: laporan magang Alexis.]
   ],
 )
 
@@ -144,4 +176,5 @@
   idea([Pengingat], [Jadwal tindakan atau pemeriksaan ulang pasien rawat inap.]),
   idea([Layanan pasien], [Pendaftaran kunjungan dan informasi antrean daring.]),
   idea([Keamanan], [_Audit log_ data klinis dan autentikasi dua faktor untuk akun berhak luas.], c: teal),
+  idea([Pengujian otomatis], [_Unit_ dan _feature test_ pada API agar fitur lama tidak rusak.]),
 )

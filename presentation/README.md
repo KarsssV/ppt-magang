@@ -32,6 +32,6 @@ Diagram digambar langsung dengan Typst.
 
 ## Sumber isi dan aset
 
-- Isi slide: buku magang Karla dan Jasmine, serta kode proyek untuk fitur yang tidak dibahas di buku.
+- Isi slide: buku magang Karla dan Jasmine, laporan magang Alexis, dan kode proyek.
 - Data pasien, nama staf, dan alamat server pada gambar sudah ditutup.
 - Ikon teknologi dari [Simple Icons](https://simpleicons.org); logo ITS dan rumah sakit dari berkas proyek.

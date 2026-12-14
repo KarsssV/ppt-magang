@@ -37,7 +37,7 @@
         #points(
           [Nomor resep otomatis: tanggal + 4 digit, dikunci agar tidak ganda],
           [API mendukung obat satuan dan racikan],
-          [Daftar resep bisa dicari dan difilter per rentang tanggal],
+          [Daftar resep difilter per tanggal; riwayat pemberian obat per pasien],
           size: 8pt, gap: 4pt,
         )
       ],

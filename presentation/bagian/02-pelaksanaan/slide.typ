@@ -158,20 +158,20 @@
 )
 
 #v(8pt)
-#label(color: blue)[Linimasa pekerjaan tim (disusun dari tanggal commit Git)]
+#label(color: blue)[Linimasa pekerjaan tim · 3 Agustus – 3 November 2026]
 #v(1pt)
-#let fase(waktu, title, items) = tcard(title, accent: blue, height: 3.75cm, inset: 8pt)[
+#let fase(waktu, title, items) = tcard(title, accent: blue, height: 4.1cm, inset: 8pt)[
   #pill(waktu, color: blue)
-  #v(5pt)
-  #points(..items, size: 7.8pt, gap: 4pt)
+  #v(4pt)
+  #points(..items, size: 7.7pt, gap: 3.5pt)
 ]
 #grid(
   columns: (1fr,) * 4,
   column-gutter: 8pt,
-  fase([5 – 18 Agustus], [Fondasi & darurat], ([RBAC dan autentikasi], [API _panic alert_], [Code Red & Code Blue], [Banner dan suara darurat])),
-  fase([19 Ags – 5 Sep], [Status & informasi], ([Tangani / batalkan kode], [Profil pengguna], [Blog], [Request & bug report])),
-  fase([7 – 30 September], [Pasien & notifikasi], ([Notifikasi & kotak masuk], [Pemeriksaan pasien], [Pemetaan akun Khanza], [Resep obat])),
-  fase([1 – 18 Oktober], [IGD & tindakan], ([Pasien IGD], [Triase & kajian keperawatan], [Kajian medis], [Tindakan rawat inap & jalan])),
+  fase([3 – 18 Agustus], [Fondasi & darurat], ([RBAC dan autentikasi], [API _panic alert_], [Code Red & Code Blue], [Banner dan suara darurat])),
+  fase([19 – 31 Agustus], [Penanganan darurat], ([Tangani / batalkan kode], [Banner bertumpuk], [Banner beranda], [Profil pengguna])),
+  fase([1 – 30 September], [Notifikasi & bug], ([Perbaikan _bug_ notifikasi & banner], [Notifikasi & kotak masuk], [Blog, request & bug report], [Pemeriksaan & resep])),
+  fase([1 Okt – 3 Nov], [IGD & penutupan], ([Pasien IGD, triase, kajian], [Tindakan rawat inap & jalan], [Pengujian & perbaikan], [Penyusunan laporan])),
 )
 
 == Pembagian Tugas Tim

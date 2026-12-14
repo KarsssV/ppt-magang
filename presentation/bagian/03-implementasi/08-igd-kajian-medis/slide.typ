@@ -11,14 +11,19 @@
   columns: (1fr, auto),
   column-gutter: 14pt,
   [
-    #block(below: 7pt)[Formulir dibagi empat langkah agar pengisian panjang tetap mudah diikuti.]
-    #flow(
-      [*1 · Data pasien* \ anamnesis, keluhan utama],
-      [*2 · Riwayat* \ penyakit, obat, alergi],
-      [*3 · Fisik* \ GCS, tanda vital, organ],
-      [*4 · Rencana* \ penunjang, diagnosis, tatalaksana],
-      height: 1.75cm,
-      size: 7.8pt,
+    #block(below: 7pt)[Formulir dibagi *tujuh bagian* yang bisa dibuka dan ditutup sendiri-sendiri.]
+    #grid(
+      columns: (1fr,) * 4,
+      gutter: 6pt,
+      ..(
+        [Data pasien & anamnesis],
+        [Riwayat kesehatan],
+        [Pemeriksaan fisik],
+        [Status lokalis],
+        [Pemeriksaan penunjang],
+        [Diagnosis / asesmen],
+        [Tatalaksana],
+      ).enumerate().map(((i, t)) => card(inset: 5pt, height: 1.15cm, align(center + horizon, text(size: 7.8pt)[*#(i + 1)* · #t]))),
     )
     #v(8pt)
     #grid(
