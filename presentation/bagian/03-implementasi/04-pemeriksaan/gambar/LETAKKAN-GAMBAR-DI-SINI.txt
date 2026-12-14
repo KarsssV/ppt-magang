@@ -1,0 +1,1 @@
+Simpan screenshot fitur ini di folder ini, lalu isi variabel shot di slide.typ.
