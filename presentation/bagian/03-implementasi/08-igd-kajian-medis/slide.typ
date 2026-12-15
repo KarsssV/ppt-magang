@@ -32,6 +32,6 @@
       tcard([Cegah ganda], accent: teal, height: 2.9cm)[Satu kajian per tanggal untuk tiap nomor rawat; duplikat ditolak.],
     )
   ],
-  phone(g("tujuh-bagian.png"), height: 6.9cm, caption: [7 bagian formulir kajian medis]),
-  phone(g("contoh-pengisian.png"), height: 6.9cm, caption: [Contoh pengisian kajian medis]),
+  phone(g("tujuh-bagiano.png"), height: 6.9cm, caption: [7 bagian formulir kajian medis]),
+  phone(g("contoh-pengisiano.png"), height: 6.9cm, caption: [Contoh pengisian kajian medis]),
 )

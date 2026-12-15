@@ -41,6 +41,6 @@
       ],
     )
   ],
-  phone(g("histori.png"), height: 6.9cm, caption: [Histori pemberian obat dan resep]),
-  phone(g("formulir.png"), height: 6.9cm, caption: [Formulir beri obat]),
+  phone(g("historio.png"), height: 6.9cm, caption: [Histori pemberian obat dan resep]),
+  phone(g("formuliro.png"), height: 6.9cm, caption: [Formulir beri obat]),
 )
