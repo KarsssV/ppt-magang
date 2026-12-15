@@ -24,7 +24,7 @@
     #points(
       [_Black-box testing_ per komponen],
       [*63 skenario* (11 komponen) dan *49 skenario* (6 fitur, laporan Alexis)],
-      [Android, Flutter Web, peramban, dan Windows],
+      [Android, Flutter Web, dan Windows],
       [Akun dokter, perawat, petugas, admin],
       [_Endpoint_ diperiksa dengan Bruno, data dengan HeidiSQL/DBeaver],
       color: blue,
@@ -124,10 +124,9 @@
   header: ([Kendala], [Dampak], [Solusi]),
   size: 8.3pt,
   inset: (x: 8pt, y: 8.5pt),
-  [*Tiga izin ditulis dengan pemisah `|`* pada satu parameter _middleware_], [Seluruh permintaan master tindakan rawat inap ditolak], [`CheckPermission` menerima daftar izin dipisah koma dan meloloskan pemilik salah satunya],
-  [*Token FCM berubah* dan dicari berdasarkan nilainya], [Token tercatat ganda, token lama tetap aktif], [Kunci pencarian diganti menjadi `device_id`; token cukup diperbarui],
-  [*CORS pada Flutter Web*], [Gambar artikel dan rekaman suara gagal dimuat], [Media dialirkan lewat rute `/api/v1/media/…` dan alamat di isi blog ditulis ulang],
-  [*Endpoint `GET /ranap` lama bermasalah* di server], [Daftar pasien rawat inap tidak bisa diandalkan], [Memakai ulang `/dokter-patients` dengan filter `Ranap`; paginasi dan pencarian ikut berlaku],
+  [*Perbedaan pemahaman alur kerja* antara tim magang dan tim pembimbing], [Fitur yang dibangun kurang sesuai dengan permintaan], [Melakukan diskusi ke pembimbing magang sebelum serta sesudah fitur dirancang],
+  [*Perubahan kebutuhan (*requirement*) yang mendadak* di tengah proses pengembangan], [Pengerjaan fitur harus diulang sehingga memengaruhi jadwal penyelesaian target berikutnya], [Menerapkan konfirmasi ulang secara tertulis untuk setiap kesepakatan fitur sebelum mulai dikerjakan],
+  [*Keterbatasan waktu koordinasi* dengan pihak pembimbing magang karena kesibukan pelayanan], [Proses validasi dan pengujian fitur baru berjalan lebih lambat dari rencana awal], [Menyusun jadwal evaluasi singkat secara berkala dan menyiapkan panduan pengujian mandiri yang ringkas],
 )
 
 == Pembelajaran dan Kompetensi
@@ -141,7 +140,7 @@
   column-gutter: 9pt,
   learn([Teknis], blue, [Aplikasi _mobile_ dengan Flutter], [REST API dan web dengan Laravel], [Otorisasi berbasis peran], [Notifikasi dengan FCM]),
   learn([Kolaborasi tim], teal, [Pembagian fitur dengan pembimbing lapangan], [_Branch_ per fitur dengan Git], [Membangun di atas kode rekan, dan sebaliknya]),
-  learn([Rekayasa perangkat lunak], blue, [Alur analisis hingga pengujian], [Bekerja dengan sistem yang sudah berjalan tanpa mengubah skemanya], [Menelusuri dan memperbaiki galat]),
+  learn([Rekayasa perangkat lunak], blue, [Alur analisis hingga pengujian], [Bekerja dengan sistem yang sudah berjalan tanpa mengubah skemanya]),
   learn([Kebutuhan pengguna], teal, [Kewenangan tiap peran di rumah sakit], [Mengikuti alur form SIMRS yang sudah dikenal], [Informasi darurat harus jelas dan tidak terlewat]),
 )
 

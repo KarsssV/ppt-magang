@@ -24,12 +24,13 @@
   "igd-medis": ("alexis",),
   "ranap": ("alexis", "karla"),
   "ralan": ("jasmine",),
-  "darurat": ("karla",),
+  "darurat": ("jasmine", "alexis",),
   "status": ("alexis",),
-  "desktop": ("jasmine",),
+  "desktop": ("jasmine", "alexis",),
   "notifikasi": ("karla",),
   "blog": ("karla",),
   "request": ("alexis", "karla"),
+  "web-manajemen": ("karla",),
 )
 
 #let nama-modul = (
@@ -49,4 +50,5 @@
   "notifikasi": "Notifikasi & kotak masuk",
   "blog": "Blog",
   "request": "Request & bug report",
+  "web-manajemen": "Web manajemen",
 )

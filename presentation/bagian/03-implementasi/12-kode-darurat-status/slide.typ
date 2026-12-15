@@ -28,5 +28,5 @@
       tcard([Tombol sesuai hak], accent: teal, height: 2.6cm)[Tiap perangkat menanyakan izinnya ke `/code-red/{id}/permissions`.],
     )
   ],
-  phone(g("status.png"), height: 6.9cm, caption: [Penanganan status]),
+  phone(g("status.png"), height: 5cm, caption: [Penanganan status]),
 )
